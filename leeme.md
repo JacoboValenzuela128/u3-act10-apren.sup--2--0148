@@ -34,7 +34,9 @@ Se configuró un `RandomForestClassifier` (100 árboles) dentro de `SelfTraining
 
 **Resultados tras el auto-entrenamiento:**
 * **Entrevista Final:** 6 candidatos (`HR-001`, `HR-002`, `HR-005`, `HR-006`, `HR-007`, `HR-008`)
+
 * **Descartado:** 6 candidatos (`HR-003`, `HR-004`, `HR-009`, `HR-010`, `HR-011`, `HR-012`)
+  
 ![alt text](image-1.png)
 
 
